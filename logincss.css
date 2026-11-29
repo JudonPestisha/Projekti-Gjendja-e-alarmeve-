@@ -88,3 +88,10 @@ img{
     margin-top: 30px;
 }
 
+.options{
+    display: flex;
+}
+
+.checkbox{
+    margin-left: 183px;
+}

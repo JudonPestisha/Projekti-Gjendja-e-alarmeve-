@@ -18,19 +18,27 @@
             <input type="text" placeholder="Enter your username" class="username">
 
             <label>Password</label>
-            <input type="password" placeholder="Enter your password" class="password">
+            <input type="password" placeholder="Enter your password" class="password" id="password">
 
             <label>Confirm Password</label>
-            <input type="password" placeholder="Confirm your password" class="password">
+            <input type="password" placeholder="Confirm your password" class="password" id="confirmPassword">
 
             <style>
                 
             </style>
             
+            <div class="options">
+            <p>
+                <input type="checkbox" onclick="seePassword2()">
+            Show Password
+            </p>
+
+            
             <p class="terms">
                 <input type="checkbox" class="checkbox">
                 I agree to the <a href="terms.html">Terms of Service</a>
             </p>
+            </div>
             
 
             <button class="signup">Sign Up</button>
@@ -46,5 +54,6 @@
         </div>
 </div>
     
+<script src="loginsignupjs.js"></script>
 </body>
 </html>
