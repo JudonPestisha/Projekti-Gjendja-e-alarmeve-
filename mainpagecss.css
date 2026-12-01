@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+header{
+    background-color: #0e1357;
+    padding: 20px 75px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); 
+}
+
+header h2{
+color: white;
+font-size: 30px;
+margin-right: auto;
+}
+
+nav a { 
+    padding-right: 20px;
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    
+}
+
+nav a:hover {
+    color: #e2e8f0;
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+}
+
+.welcome h1 {
+    color: black;
+}
+
+.welcome p {
+    max-width: 400px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #1e268b;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.button:hover{
+    background-color: #1e258b9d;
+}
+
+.features {
+    text-align: center;
+    padding: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+article {
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+}
+
+aside {
+    background-color: #e8e9f5;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #0e1357;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+}

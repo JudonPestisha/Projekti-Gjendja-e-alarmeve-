@@ -29,9 +29,7 @@ h2{
     font-size: 30px;
 }
 
-.description{
-    font-size: 20px;
-}
+
 
 p{
     color: #333;
@@ -58,7 +56,7 @@ box-sizing: border-box;
 button {
     margin-top: 10px;
     padding: 12px;
-    width: 120px;
+    width: 60%;
     background-color: #1e268b;
     color: white;
     border: none;
@@ -93,5 +91,5 @@ img{
 }
 
 .checkbox{
-    margin-left: 183px;
+    margin-left: 118px;
 }
