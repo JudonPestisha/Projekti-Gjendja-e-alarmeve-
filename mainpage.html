@@ -13,9 +13,9 @@
 
         <nav>
             <a href="mainpage.html">Home</a>
-            <a href="#about">About</a>
-            <a href="contact.html">Contact</a>
-            <a href="guide.html">Battery Guide</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Battery Guide</a>
         </nav>
     </header>
     
@@ -23,63 +23,76 @@
 
         
 <section class="slider">
-
     <img src="alarm1.png" id="slide">
 
-    <div class="overlay"></div>
+    <div class="overlay">
+        <button class="previous" onclick="previous()"><</button>
 
-    <button class="previous" onclick="previous()"><</button>
+        <div class="slidetext">
+            <h1 id="title">Keep Your Home Protected</h1>
+            <p id="description">
+                Monitor your alarm battery levels and make sure your security system is always ready.
+            </p>
 
-    <div class="slide-text">
-        <h1 id="title">Keep Your Home Protected</h1>
+            <a href="signup.html" class="button">Get Started</a>
+            <a href="login.html" class="button">Log In</a>
+        </div>
 
-        <p id="description">
-            Monitor your alarm battery levels and make sure
-            your security system is always ready.
-        </p>
-
-        <a href="signup.html" class="button">Get Started</a>
-        <a href="login.html" class="button">Log In</a>
+        <button class="next" onclick="next()">></button>
     </div>
-
-    <button class="next" onclick="next()">></button>
-
 </section>
 
 
-        <section class="features" id="about">
+       <section class="features" id="about">
 
-            <h2>What We Offer</h2>
+    <h2>What We Offer</h2>
 
-            <div class="cards">
+    <p class="features-description">
+        Alarm Monitoring helps you keep track of your home security system and make sure everything is working properly.
+    </p>
 
-                <article>
-                    <h3>Battery Monitoring</h3>
-                    <p>Check the battery level of your home alarm system.</p>
-                </article>
+    <div class="cards">
 
-                <article>
-                    <h3>Low Battery Warnings</h3>
-                    <p>Get informed when your alarm battery needs attention.</p>
-                </article>
+        <article>
+            <h3>Battery Monitoring</h3>
+            <p>Easily check the battery level of your home alarm system.
+                See how much battery is remaining and make sure your security system is always ready.
+            </p>
+        </article>
 
-                <article>
-                    <h3>Battery Guide</h3>
-                    <p>Learn how to maintain and replace your alarm batteries.</p>
-                </article>
+        <article>
+            <h3>Low Battery Warnings</h3>
+            <p>
+                Get notified when your alarm battery is running low. This helps you take action early and avoid unexpectedproblems with your security system.
+            </p>
+        </article>
 
-            </div>
+        <article>
+            <h3>Battery Maintenance</h3>
+            <p>
+                Learn how to take care of your alarm batteries.Find useful tips about battery life, maintenanceand when it might be time for a replacement.
+            </p>
+        </article>
 
-        </section>
+    </div>
 
+    </section>
 
         <aside>
-            <h2>Keep Your Alarm Ready</h2>
-            <p>
-                Regularly checking your alarm battery helps keep
-                your security system working properly.
-            </p>
-        </aside>
+    <h2>Why Battery Monitoring Matters</h2>
+
+    <p>
+        Your home alarm system needs a working battery to continue protecting your home, even during a power outage.
+    </p>
+
+    <p>
+        Checking your battery regularly can help you
+        avoid unexpected problems and keep your
+        security system ready when you need it.
+    </p>
+
+    <a href="#" class="button">Learn More</a>
+    </aside>
 
     </main>
 

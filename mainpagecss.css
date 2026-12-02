@@ -5,7 +5,7 @@ body{
 
 header{
     background-color: #0e1357;
-    padding: 20px 75px;
+    padding: 5px 75px;
     align-items: center;
     justify-content: center;
     display: flex;
@@ -30,20 +30,7 @@ nav a:hover {
     color: #e2e8f0;
 }
 
-.welcome {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 50px;
-}
 
-.welcome h1 {
-    color: black;
-}
-
-.welcome p {
-    max-width: 400px;
-}
 
 .button {
     display: inline-block;
@@ -53,6 +40,9 @@ nav a:hover {
     text-decoration: none;
     border-radius: 20px;
     margin-top: 10px;
+    min-width: 115px;
+    box-sizing: border-box;
+    text-align: center;
 }
 
 .button:hover{
@@ -60,28 +50,62 @@ nav a:hover {
 }
 
 
+
 .features {
     text-align: center;
-    padding: 30px;
+    padding: 50px;
+}
+
+.features h2 {
+    color: #0e1357;
+    font-size: 30px;
+}
+
+.features-description {
+    font-size: 16px;
+    margin-bottom: 35px;
 }
 
 .cards {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 25px;
 }
 
 article {
-    background-color: white;
-    padding: 20px;
-    width: 200px;
+    background-color: #f2f2f7;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
 }
+
+article h3 {
+    color: #1e268b;
+    font-size: 20px;
+}
+
+article p {
+    line-height: 1.6;
+}
+
 
 aside {
     background-color: #e8e9f5;
-    padding: 20px;
+    padding: 40px;
     text-align: center;
 }
+
+aside h2 {
+    color: #0e1357;
+    font-size: 28px;
+}
+
+aside p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
 
 footer {
     background-color: #0e1357;
@@ -96,9 +120,9 @@ footer a {
 
 
 .slider {
+    display: flex;
     width: 100%;
     height: 450px;
-    position: relative;
 }
 
 .slider img {
@@ -108,45 +132,37 @@ footer a {
 }
 
 .overlay {
-    background-color: rgba(14, 19, 87, 0.6);
-    position: absolute;
     width: 100%;
-    height: 100%;
-    top: 0;
+    margin-left: -100%;
+    background-color: rgba(14, 19, 87, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    box-sizing: border-box;
 }
 
-.slide-text {
-    position: absolute;
-    top: 100px;
-    left: 15%;
+.slidetext {
     color: white;
+    text-align: center;
 }
 
-.slide-text h1 {
-    color: white;
+.slidetext h1 {
     font-size: 40px;
 }
 
-.slide-text p {
-    color: white;
+.slidetext p {
     font-size: 17px;
     width: 400px;
+    text-align: center;
+    margin: 10px auto;
+  
 }
 
 .slider button {
-    position: absolute;
-    top: 50%;
     background-color: #0e1357;
     color: white;
     border: none;
     padding: 15px;
     cursor: pointer;
-}
-
-.previous {
-    left: 20px;
-}
-
-.next {
-    right: 20px;
 }
