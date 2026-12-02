@@ -59,6 +59,7 @@ nav a:hover {
     background-color: #1e258b9d;
 }
 
+
 .features {
     text-align: center;
     padding: 30px;
@@ -91,4 +92,61 @@ footer {
 
 footer a {
     color: white;
+}
+
+
+.slider {
+    width: 100%;
+    height: 450px;
+    position: relative;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    background-color: rgba(14, 19, 87, 0.6);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+}
+
+.slide-text {
+    position: absolute;
+    top: 100px;
+    left: 15%;
+    color: white;
+}
+
+.slide-text h1 {
+    color: white;
+    font-size: 40px;
+}
+
+.slide-text p {
+    color: white;
+    font-size: 17px;
+    width: 400px;
+}
+
+.slider button {
+    position: absolute;
+    top: 50%;
+    background-color: #0e1357;
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.previous {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
 }

@@ -21,21 +21,30 @@
     
     <main>
 
-        <section class="welcome">
+        
+<section class="slider">
 
-            <div>
-                <h1>Keep Your Home Protected</h1>
+    <img src="alarm1.png" id="slide">
 
-                <p>
-                    Monitor your alarm battery levels and make sure
-                    your security system is always ready.
-                </p>
+    <div class="overlay"></div>
 
-                <a href="signup.html" class="button">Get Started</a>
-                <a href="login.html" class="button">Log In</a>
-            </div>
+    <button class="previous" onclick="previous()"><</button>
 
-        </section>
+    <div class="slide-text">
+        <h1 id="title">Keep Your Home Protected</h1>
+
+        <p id="description">
+            Monitor your alarm battery levels and make sure
+            your security system is always ready.
+        </p>
+
+        <a href="signup.html" class="button">Get Started</a>
+        <a href="login.html" class="button">Log In</a>
+    </div>
+
+    <button class="next" onclick="next()">></button>
+
+</section>
 
 
         <section class="features" id="about">
@@ -81,7 +90,7 @@
     </footer>
 
 
-            
+    <script src="mainpgjs.js"></script>
 
 </body>
 </html>
