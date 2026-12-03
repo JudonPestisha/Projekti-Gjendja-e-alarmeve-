@@ -166,3 +166,98 @@ footer a {
     padding: 15px;
     cursor: pointer;
 }
+
+
+.welcomedash {
+    background-color: #e8e9f5;
+    text-align: center;
+    padding: 30px;
+}
+
+.welcomedash h1 {
+    color: #0e1357;
+    font-size: 30px;
+}
+
+.online {
+    display: inline-block;
+    background-color: lightgreen;
+    color: darkgreen;
+    padding: 7px 15px;
+    border-radius: 15px;
+}
+
+.alarmsdash {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+.alarmtitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.alarmtitle h2 {
+    color: #0e1357;
+}
+
+.alarmtitle p {
+    color: #555;
+}
+
+.cardsdash {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cardsdash article {
+    background-color: #1e268b;
+    color: white;
+    padding: 25px;
+    width: 240px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cardsdash article h3 {
+    color: white;
+}
+
+.battery {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.good {
+    display: inline-block;
+    background-color: lightgreen;
+    color: darkgreen;
+    padding: 6px 15px;
+    border-radius: 15px;
+}
+
+.low {
+    display: inline-block;
+    background-color: #ffaaaa;
+    color: darkred;
+    padding: 6px 15px;
+    border-radius: 15px;
+}
+
+.addalarmdash {
+    background-color: #e8e9f5;
+    text-align: center;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 1040px;
+    border-radius: 10px;
+}
+
+.addalarmdash h2 {
+    color: #0e1357;
+}
