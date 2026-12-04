@@ -21,59 +21,141 @@
 
 <main>
 
-    <section class="welcomedash">
-        <h1>My Dashboard</h1>
+     <section class="dashboarddash">
 
-        <p>Welcome back, User!</p>
+            <div class="dashboardtitle">
+                <h1>Alarm Monitoring Dashboard</h1>
+                <p>Welcome back!</p>
+            </div>
 
-        <span class="online">Online</span>
-    </section>
+            <div class="statsdash">
 
+                <article>
+                    <p>Total Alarms</p>
+                    <h2>4</h2>
+                </article>
 
-    <section class="alarmsdash">
+                <article>
+                    <p>Good Battery</p>
+                    <h2 class="green">2</h2>
+                </article>
 
-        <div class="alarmtitle">
-            <h2>My Alarms</h2>
-            <p>2 alarms</p>
-        </div>
+                <article>
+                    <p>Low Battery</p>
+                    <h2 class="orange">1</h2>
+                </article>
 
-        <div class="cardsdash">
+                <article>
+                    <p>Critical</p>
+                    <h2 class="red">1</h2>
+                </article>
 
-            <article>
-                <h3>Home Alarm</h3>
+            </div>
 
-                <h2 class="battery">85%</h2>
+            <section class="searchdash">
 
-                <p>Battery Level</p>
+                <input type="text" placeholder="Search alarm or location">
 
-                <span class="good">Good</span>
-            </article>
+                <button>All</button>
+                <button>Low Battery</button>
+                <button>Critical</button>
 
+            </section>
 
-            <article>
-                <h3>Garage Alarm</h3>
+            <section class="tabledash">
 
-                <h2 class="battery">20%</h2>
+                <h2>My Alarms</h2>
 
-                <p>Battery Level</p>
+                <table>
 
-                <span class="low">Low Battery</span>
-            </article>
+                    <tr>
+                        <th>Alarm</th>
+                        <th>Location</th>
+                        <th>Battery</th>
+                        <th>Level</th>
+                        <th>Status</th>
+                    </tr>
 
-        </div>
+                    <tr>
+                        <td>Alarm A</td>
+                        <td>Main Entrance</td>
+                        <td>
+                            <div class="batterybar">
+                                <div class="level greenbar" style="width:92%"></div>
+                            </div>
+                        </td>
+                        <td>92%</td>
+                        <td class="green">Good</td>
+                    </tr>
 
-    </section>
+                    <tr>
+                        <td>Alarm B</td>
+                        <td>Storage</td>
+                        <td>
+                            <div class="batterybar">
+                                <div class="level greenbar" style="width:64%"></div>
+                            </div>
+                        </td>
+                        <td>64%</td>
+                        <td class="green">Good</td>
+                    </tr>
 
+                    <tr>
+                        <td>Alarm C</td>
+                        <td>Second Floor</td>
+                        <td>
+                            <div class="batterybar">
+                                <div class="level orangebar" style="width:23%"></div>
+                            </div>
+                        </td>
+                        <td>23%</td>
+                        <td class="orange">Low Battery</td>
+                    </tr>
 
-    <section class="addalarmdash">
+                    <tr>
+                        <td>Alarm D</td>
+                        <td>Garage</td>
+                        <td>
+                            <div class="batterybar">
+                                <div class="level redbar" style="width:7%"></div>
+                            </div>
+                        </td>
+                        <td>7%</td>
+                        <td class="red">Critical</td>
+                    </tr>
 
-        <h2>+ Add New Alarm</h2>
+                </table>
 
-        <p>Add another alarm to your dashboard.</p>
+            </section>
 
-        <a href="#" class="button">Add Alarm</a>
+            <section class="addalarmdash">
 
-    </section>
+                <h2>+ Add New Alarm</h2>
+
+                <p>Add another alarm to your dashboard.</p>
+
+                <form>
+
+                    <label>Alarm Name</label>
+                    <input type="text" placeholder="Enter alarm name">
+
+                    <label>Location</label>
+                    <input type="text" placeholder="Enter location">
+
+                    <label>Battery Type</label>
+                    <select>
+                        <option>Lithium 12V</option>
+                        <option>Alkaline</option>
+                        <option>Rechargeable</option>
+                    </select>
+
+                    <button type="button">Save Alarm</button>
+
+                </form>
+
+            </section>      
+
+        </section>
 
 </main>
 

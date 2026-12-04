@@ -61,12 +61,12 @@ nav a:hover {
     font-size: 30px;
 }
 
-.features-description {
+.featuresdhedescription {
     font-size: 16px;
     margin-bottom: 35px;
 }
 
-.cards {
+.kartat {
     display: flex;
     justify-content: center;
     gap: 25px;
@@ -167,97 +167,163 @@ footer a {
     cursor: pointer;
 }
 
+.dashboarddash {
+    padding: 30px 50px;
+}
 
-.welcomedash {
-    background-color: #e8e9f5;
+.dashboardtitle {
     text-align: center;
-    padding: 30px;
+    margin-bottom: 30px;
 }
 
-.welcomedash h1 {
+.dashboardtitle h1 {
     color: #0e1357;
-    font-size: 30px;
 }
 
-.online {
-    display: inline-block;
-    background-color: lightgreen;
-    color: darkgreen;
-    padding: 7px 15px;
-    border-radius: 15px;
-}
-
-.alarmsdash {
-    max-width: 1100px;
-    margin: auto;
-    padding: 30px;
-}
-
-.alarmtitle {
+.statsdash {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
 }
 
-.alarmtitle h2 {
-    color: #0e1357;
+.statsdash article {
+    background-color: #e8e9f5;
+    padding: 15px 20px;
+    flex: 1;
+    border-radius: 8px;
 }
 
-.alarmtitle p {
+.statsdash article p {
     color: #555;
 }
 
-.cardsdash {
+.statsdash article h2 {
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+.green {
+    color: green;
+}
+
+.orange {
+    color: #d18b00;
+}
+
+.red {
+    color: #d93636;
+}
+
+.searchdash {
     display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
-.cardsdash article {
-    background-color: #1e268b;
-    color: white;
-    padding: 25px;
-    width: 240px;
-    box-sizing: border-box;
+.searchdash input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.searchdash button {
+    padding: 10px 18px;
+    background-color: #e8e9f5;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tabledash {
+    margin-bottom: 30px;
+    overflow-x: auto;
+}
+
+.tabledash h2 {
+    color: #0e1357;
+}
+
+.tabledash table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabledash th {
+    background-color: #e8e9f5;
+    color: #0e1357;
+    padding: 15px;
+}
+
+.tabledash td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.batterybar {
+    width: 150px;
+    height: 10px;
+    background-color: #ddd;
     border-radius: 10px;
-    text-align: center;
+    overflow: hidden;
 }
 
-.cardsdash article h3 {
-    color: white;
+.level {
+    height: 10px;
+    border-radius: 10px;
 }
 
-.battery {
-    font-size: 40px;
-    margin-bottom: 5px;
+.greenbar {
+    background-color: #16a34a;
 }
 
-.good {
-    display: inline-block;
-    background-color: lightgreen;
-    color: darkgreen;
-    padding: 6px 15px;
-    border-radius: 15px;
+.orangebar {
+    background-color: #e5a000;
 }
 
-.low {
-    display: inline-block;
-    background-color: #ffaaaa;
-    color: darkred;
-    padding: 6px 15px;
-    border-radius: 15px;
+.redbar {
+    background-color: #dc4444;
 }
 
 .addalarmdash {
     background-color: #e8e9f5;
-    text-align: center;
     padding: 25px;
-    margin: 20px auto;
-    max-width: 1040px;
     border-radius: 10px;
+    margin-bottom: 30px;
 }
 
 .addalarmdash h2 {
     color: #0e1357;
+    text-align: center;
 }
+
+.addalarmdash p {
+    text-align: center;
+}
+
+.addalarmdash form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.addalarmdash input,
+.addalarmdash select {
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+.addalarmdash button {
+    background-color: #1e268b;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
